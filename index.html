@@ -2,20 +2,22 @@
 <html lang="fr"><head><meta charset="utf-8">
 <title>Traversée anglais</title>
 <meta name="claude:search" content="Application pour apprendre l'anglais à partir du français, du niveau débutant à l'anglais professionnel. On y suit des leçons avec audio, exercices, dialogues et prononciation, puis on révise les mots par répétition espacée. Écran bleu avec un ferry qui traverse la Manche selon la progression. Cours de langue, flashcards, vocabulaire, English course for French speakers.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#1346a8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231346a8'/%3E%3Cpath d='M10 36h44l-7 14H18zM20 24h22v10H20zM30 14h7v9h-7z' fill='%23fff'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1730);--ink:light-dark(#0d1d3d,#eef3ff);--soft:light-dark(#4b5a78,#aebbd8);--line:light-dark(#d3dbea,#2b3b60);--tint:light-dark(#e9f0fc,#17274a);--sea:light-dark(#1346a8,#12357f);--act:light-dark(#1346a8,#86adff);--onact:light-dark(#fff,#0c1730);--red:light-dark(#c22032,#ff8f98);--ok:light-dark(#14713f,#74d79e);--okbg:light-dark(#e2f4e9,#123a2a);--nobg:light-dark(#fce8ea,#451c29)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Cabin,"Gill Sans",Candara,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18.5px/1.5 "Times New Roman",Tinos,Times,serif;overflow-x:clip;padding-bottom:76px}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,6vw,48px);line-height:1.06;font-weight:700;text-wrap:balance}h2{font-size:24px;line-height:1.2}h3{font-size:18px}
 button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .w{max-width:1080px;margin:auto;padding-inline:max(18px,4vw)}.n{max-width:640px}
-.soft{color:var(--soft)}.sm{font-size:15px}[hidden]{display:none!important}
+.soft{color:var(--soft)}.sm{font-size:16px}[hidden]{display:none!important}
 .b{min-height:48px;padding:10px 22px;border:0;border-radius:10px;background:var(--act);color:var(--onact);font-weight:700}
 .b.g{background:none;color:var(--act);box-shadow:inset 0 0 0 2px var(--act)}.b.q{background:none;color:var(--soft);padding-inline:10px;font-weight:500;text-decoration:underline}
 .b:disabled{opacity:.4;cursor:default}.r{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -24,7 +26,7 @@ button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
 </style></head><body>
 <style>
 nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0)}
-nav button{flex:1;max-width:150px;min-height:62px;border:0;background:none;color:var(--soft);font-size:14px;padding:6px 2px;display:grid;justify-items:center;gap:2px}nav svg{width:24px}nav [aria-current]{color:var(--act);font-weight:700}
+nav button{flex:1;max-width:150px;min-height:62px;border:0;background:none;color:var(--soft);font-size:15px;padding:6px 1px;display:grid;justify-items:center;gap:2px}nav svg{width:24px}nav [aria-current]{color:var(--act);font-weight:700}
 nav i{font-style:normal;background:var(--red);color:var(--bg);border-radius:9px;padding:0 6px;font-size:13px;position:absolute;margin-left:34px}
 .hero{background:var(--sea);color:#fff;overflow:hidden}.hero .w{padding-top:26px;padding-bottom:8px;display:grid;gap:16px}.hero .b{background:#fff;color:#1346a8}.hero .b.g{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .hero svg.sc{display:block;width:100%;height:clamp(150px,30vw,300px)}
@@ -36,7 +38,7 @@ nav i{font-style:normal;background:var(--red);color:var(--bg);border-radius:9px;
 .stop::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:6px;background:var(--line)}.stop:first-child::before{top:50%}.stop:last-child::before{bottom:50%}
 .stop b{display:block;font-size:18px}.dot{position:relative;width:34px;height:34px;border-radius:50%;border:6px solid var(--line);background:var(--bg);display:grid;place-items:center}
 .stop.ok .dot{border-color:var(--act);background:var(--act);color:var(--onact)}.stop.ok::before{background:var(--act)}.stop.nx .dot{border-color:var(--red)}.dot svg{width:20px}
-.row{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.row b{display:block}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.row b{display:block}
 input[type=text],textarea,select{width:100%;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
 label{font-weight:600;display:grid;gap:6px}.stack{display:grid;gap:16px;align-content:start}
 .days{display:flex;gap:4px;align-items:end;height:130px}.days div{flex:1;display:grid;align-content:end;justify-items:center;height:100%;font-size:13px;color:var(--soft)}.days i{width:100%;background:var(--act);border-radius:4px 4px 0 0;min-height:2px}
@@ -45,7 +47,7 @@ label{font-weight:600;display:grid;gap:6px}.stack{display:grid;gap:16px;align-co
 .card .a{background:var(--bg)}.card{background:var(--tint);border-radius:16px;padding:30px 22px;display:grid;gap:14px;justify-items:center;text-align:center}
 .opt{display:grid;gap:10px}.opt button,.tile{min-height:54px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 16px;text-align:left;font-weight:600}
 .opt .good{border-color:var(--ok);background:var(--okbg)}.opt .bad{border-color:var(--red);background:var(--nobg)}
-.tile{min-height:48px}.zone{min-height:66px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;padding-bottom:10px;align-content:start}
+.opt.px{grid-template-columns:1fr 1fr}.opt.px button{display:grid;place-items:center;padding:18px}img{max-width:100%}.tile{min-height:48px}.zone{min-height:66px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;padding-bottom:10px;align-content:start}
 .fb{padding:16px 18px;border-radius:12px;display:grid;gap:4px}.fb.good{background:var(--okbg)}.fb.bad{background:var(--nobg)}.fb strong{font-size:19px}
 .ln{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0}.ln.me>div{background:var(--tint);border-radius:12px;padding:10px 14px}
 .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gr button{min-height:62px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-weight:700;padding:4px}.gr small{display:block;font-weight:400;color:var(--soft);font-size:13px}
@@ -56,18 +58,19 @@ label{font-weight:600;display:grid;gap:6px}.stack{display:grid;gap:16px;align-co
 <nav id="nav" aria-label="Menu"></nav>
 <main id="app"><div class="w sec"><h1>Traversée</h1><p>Chargement des leçons…</p></div></main>
 <div id="say" class="w" role="status" style="position:fixed;inset:auto 0 84px;z-index:6;pointer-events:none"></div>
-<script src="content.js"></script>
+<script src="config.js"></script>
 <script>{
-const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),L=window.LESSONS,KEY='traversee.v1';
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),KEY='traversee.v1';
 const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const I={home:ic('<path d="M3 11l9-7 9 7v9H3z"/>'),les:ic('<circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 8v8M12 5h9M12 19h9"/>'),rev:ic('<path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/>'),lex:ic('<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>'),pro:ic('<path d="M4 20V10M12 20V4M20 20v-7"/>'),au:ic('<path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>'),ok:ic('<path d="M5 12l5 5 9-10"/>'),mic:ic('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>')};
+const I={home:ic('<path d="M3 11l9-7 9 7v9H3z"/>'),les:ic('<circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 8v8M12 5h9M12 19h9"/>'),rev:ic('<path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/>'),lex:ic('<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>'),adm:ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5a3.5 3.5 0 0 1 0 6.5M18.5 14.5a6 6 0 0 1 3 5.5"/>'),pro:ic('<path d="M4 20V10M12 20V4M20 20v-7"/>'),au:ic('<path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>'),ok:ic('<path d="M5 12l5 5 9-10"/>'),mic:ic('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>')};
+let L=window.LESSONS||[],IM=window.IMAGES||{};
 /* ---------- état et sauvegarde ---------- */
 const fresh=()=>({v:1,t:0,done:{},cards:{},days:{},goal:40,accent:'en-GB',listen:true,mine:[]});
 const norm0=o=>Object.assign(fresh(),o&&o.v===1?o:{});
 let S=fresh();try{S=norm0(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
 let tab='home',ses=null,modal='',q='',ref=null,ready=false,busy=false,dirty=false,tm;
 const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-function save(){S.t=Date.now();local();dirty=true;clearTimeout(tm);tm=setTimeout(push,1500)}
+function save(){S.t=Date.now();local();dirty=true;clearTimeout(tm);tm=setTimeout(push,1500);later()}
 async function push(){if(!ref||!ready||busy||!dirty)return;busy=true;dirty=false;try{await ref.set({t:S.t,json:JSON.stringify(S)})}catch(e){}busy=false;if(dirty)tm=setTimeout(push,1500)}
 async function cloud(){if(!window.claude?.use)return;try{const[db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!u)return;const id=await u.id();if(!id)return;ref=db.doc('data/users/'+id+'/progress');const s=await ref.get();
  if(s.exists){const d=s.data();if(d.t>S.t){S=norm0(JSON.parse(d.json));local();if(!ses)draw()}else if(d.t<S.t)dirty=true}else{if(s.metadata?.fromCache)return;dirty=S.t>0}ready=true;push()}catch(e){}}
@@ -90,6 +93,8 @@ function speak(t,slow){const vs=syn?.getVoices()||[],lg=v=>v.lang.replace('_','-
  if(!syn||(vs.length&&!v))return noVoice();
  syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=v?v.lang:S.accent;if(v)u.voice=v;u.rate=slow?.6:.95;u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))tts?tts.speak(t,{language:'en',rate:slow?.7:1}).catch(()=>{}):noVoice()};syn.speak(u)}
 const au=(t,s)=>`<button class="a" data-a="au" data-t="${esc(t)}" ${s?'data-s="1"':''} aria-label="${s?'Écouter lentement':'Écouter'}">${s?'<b style="font-size:14px">½×</b>':I.au}</button>`;
+/* ---------- images ---------- */
+const im=(en,px,alt='')=>IM[en]?`<img src="data:image/svg+xml,${encodeURIComponent(IM[en][0]).replace(/'/g,'%27')}" width="${px}" height="${px}" alt="${esc(alt)}">`:'';
 /* ---------- comparaison de textes ---------- */
 const EXP={"i'm":'i am',"you're":'you are',"he's":'he is',"she's":'she is',"it's":'it is',"we're":'we are',"they're":'they are',"don't":'do not',"doesn't":'does not',"didn't":'did not',"i'd":'i would',"i'll":'i will',"let's":'let us',"what's":'what is',"can't":'cannot',mister:'mr'};
 const norm=s=>s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[^a-z0-9' ]/g,' ').split(/\s+/).filter(Boolean).map(w=>EXP[w]||w).join(' ');
@@ -102,6 +107,8 @@ const pick=(w,pool,dir)=>{const f=dir==='fe'?0:1;return{k:'pick',dir,en:w[0],fr:
 function build(l){const W=l.words,P=l.phrases,s=[],ls=S.listen&&!mute;
  const half=(a,m)=>{a.forEach(w=>s.push({k:'card',en:w[0],fr:w[1]}));sh(a).forEach((w,i)=>s.push(pick(w,W,m[i%m.length])))};
  half(W.slice(0,5),['ef','fe']);half(W.slice(5),ls?['au','fe']:['ef','fe']);
+ const g=sh(W.filter(w=>IM[w[0]]?.[1]));
+ g.slice(0,3).forEach(w=>s.push({...pick(w,W,'fe'),dir:'im'}));if(g.length>3)g.slice(-2).forEach(w=>s.push({k:'pix',en:w[0],fr:w[1],opts:sh([w,...sh(g.filter(x=>x!==w)).slice(0,3)]).map(x=>x[0]),ans:w[0]}));
  s.push({k:'tip',id:l.id});l.gram.q.forEach(g=>s.push({k:'gram',q:g[0],opts:g[1],ans:g[1][g[2]],why:g[3]}));
  s.push({k:'list',id:l.id});const p=sh(P);
  p.slice(0,3).forEach(x=>s.push({k:'order',en:x[0],fr:x[1],tiles:sh(x[0].split(' '))}));
@@ -136,8 +143,9 @@ pro(){const cs=Object.values(S.cards),k=cs.filter(c=>c.i>=21).length,dn=Object.k
 <section class="stack"><h2>Réglages</h2><label>Objectif quotidien<select id="goal">${[[20,'20 exercices (environ 5 min)'],[40,'40 exercices (environ 12 min)'],[80,'80 exercices (environ 25 min)']].map(g=>`<option value="${g[0]}" ${S.goal===g[0]?'selected':''}>${g[1]}</option>`).join('')}</select></label>
 <label>Accent de la voix<select id="accent">${[['en-GB','Britannique'],['en-US','Américain']].map(g=>`<option value="${g[0]}" ${S.accent===g[0]?'selected':''}>${g[1]}</option>`).join('')}</select></label>
 <label>Exercices d'écoute<select id="listen"><option value="1">Avec</option><option value="0" ${S.listen?'':'selected'}>Sans (transports, bureau)</option></select></label></section>
+${API?`<section class="stack"><h2>Sécurité</h2><p class="soft">Connecté : ${esc(who.nom)}</p><label>Verrouiller après<select id="wait">${[[1,'1 minute sans activité'],[5,'5 minutes sans activité'],[15,'15 minutes sans activité']].map(g=>`<option value="${g[0]}" ${wait()===g[0]?'selected':''}>${g[1]}</option>`).join('')}</select></label><div class="r"><button class="b g" data-a="lock">Verrouiller</button><button class="b g" data-a="repin">Changer le PIN</button></div><div id="out"><button class="b q" data-a="out" style="padding-left:0">Déconnecter cet appareil</button></div></section>`:''}
 <section class="stack"><h2>Sauvegarde</h2><p class="soft">Pour changer de téléphone, copiez votre progression et collez-la dans l'application de l'autre appareil.</p><label>Code de sauvegarde<textarea id="bak" rows="3" autocomplete="off"></textarea></label><div class="r"><button class="b g" data-a="copy">Copier ma progression</button><button class="b g" data-a="rest">Restaurer ce code</button></div><div class="r" id="rz"><button class="b q" data-a="rz" style="padding-left:0">Tout effacer</button></div></section></div></div>`}};
-const rows=a=>a.map(w=>`<div class="row">${au(w[0])}<span><b lang="en">${esc(w[0])}</b><span class="soft">${esc(w[1])}</span></span></div>`).join('');
+const rows=a=>a.map(w=>`<div class="row">${au(w[0])}<span><b lang="en">${esc(w[0])}</b><span class="soft">${esc(w[1])}</span></span>${im(w[0],40)}</div>`).join('');
 const res=()=>{const f=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),t=f(q.trim()),r=all().filter(x=>t?f(x.en+' '+x.fr).includes(t):x.w).slice(0,t?60:12);return r.length?rows(r.map(x=>[x.en,x.fr]))+(t?'':`<p class="soft sm" style="padding-top:10px">12 mots sur ${all().filter(x=>x.w).length}. Tapez un mot pour chercher dans tout le contenu.</p>`):'<p>Aucun résultat. Vous pouvez ajouter ce mot ci-dessous.</p>'};
 const tip=l=>`<section class="stack"><h2>${esc(l.gram.title)}</h2>${l.gram.text.map(t=>`<p>${esc(t)}</p>`).join('')}</section>`;
 const dial=l=>l.dia.map(d=>`<div class="ln ${d[0]==='Vous'?'me':''}">${au(d[1])}<div><span class="soft sm">${esc(d[0])}</span><br><b lang="en">${esc(d[1])}</b><br><span class="soft fr">${esc(d[2])}</span></div></div>`).join('');
@@ -145,8 +153,9 @@ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let mic=!!SR;
 const cont='<button class="b" data-a="nx" id="nx">Continuer</button>';
 const fb=(ok,x,why)=>`<div class="fb ${ok?'good':'bad'}" role="status"><strong>${ok?'Exact':'Pas tout à fait'}</strong>${x.k==='gram'?`<span>${esc(x.q.replace('___',x.ans))}</span><span>${esc(why)}</span>`:`<span><b lang="en">${esc(x.en)}</b> · ${esc(x.fr)}</span>`}${why&&x.k!=='gram'?`<span>${esc(why)}</span>`:''}</div>`;
 const X={
-card:x=>`<p class="soft">Nouveau mot</p><div class="card"><p class="word" lang="en">${esc(x.en)}</p><p style="font-size:20px">${esc(x.fr)}</p><div class="r">${au(x.en)}${au(x.en,1)}</div></div><p class="soft">Répétez-le à voix haute avant de continuer.</p>${cont}`,
-pick:(x,s)=>{if(mute&&x.dir==='au')x.dir='ef';return`<p class="soft">${x.dir==='au'?'Écoutez et choisissez la traduction':x.dir==='ef'?'Que veut dire':'Comment dit-on en anglais'}</p>${x.dir==='au'?`<div class="r">${au(x.en)}${au(x.en,1)}</div>`:`<p class="word">${esc(x.dir==='ef'?x.en:x.fr)}</p>`}${opts(x,s)}`},
+card:x=>`<p class="soft">Nouveau mot</p><div class="card">${im(x.en,112)}<p class="word" lang="en">${esc(x.en)}</p><p style="font-size:20px">${esc(x.fr)}</p><div class="r">${au(x.en)}${au(x.en,1)}</div></div><p class="soft">Répétez-le à voix haute avant de continuer.</p>${cont}`,
+pick:(x,s)=>{if(mute&&x.dir==='au')x.dir='ef';if(x.dir==='im')return`<p class="soft">Que voyez-vous ? Choisissez le mot anglais</p><div class="card">${im(x.en,132,s.f?x.en:'Image à nommer : '+x.fr)}</div>${opts(x,s)}`;return`<p class="soft">${x.dir==='au'?'Écoutez et choisissez la traduction':x.dir==='ef'?'Que veut dire':'Comment dit-on en anglais'}</p>${x.dir==='au'?`<div class="r">${au(x.en)}${au(x.en,1)}</div>`:`<p class="word">${esc(x.dir==='ef'?x.en:x.fr)}</p>`}${opts(x,s)}`},
+pix:(x,s)=>`<p class="soft">Choisissez l'image qui correspond</p><div class="r"><p class="word" lang="en">${esc(x.en)}</p>${au(x.en)}</div><div class="opt px">${x.opts.map((o,i)=>`<button data-a="op" data-i="${i}" ${s.f?'disabled':''} class="${s.f?(o===x.ans?'good':i===s.c?'bad':''):''}">${im(o,84,L.flatMap(l=>l.words).find(w=>w[0]===o)?.[1]||'')}</button>`).join('')}</div>${s.f?fb(s.ok,x)+cont:''}`,
 gram:(x,s)=>`<p class="soft">Choisissez la bonne réponse</p><p class="word" style="font-size:26px">${esc(x.q)}</p>${opts(x,s)}`,
 tip:x=>`<p class="soft">Point de grammaire</p>${tip(lesson(x.id))}${cont}`,
 list:x=>`<p class="soft">Phrases utiles : écoutez, puis répétez chacune</p><div>${rows(lesson(x.id).phrases)}</div>${cont}`,
@@ -155,15 +164,56 @@ type:(x,s)=>`<p class="soft">Écrivez en anglais</p><p class="word">${esc(x.fr)}
 dict:(x,s)=>mute?`<p class="soft">Recopiez la phrase</p><p class="word" lang="en" style="font-size:26px">${esc(x.en)}</p><p>${esc(x.fr)}</p>${inp(x,s,'Votre phrase en anglais')}`:`<p class="soft">Dictée : écoutez et écrivez la phrase</p><div class="r">${au(x.en)}${au(x.en,1)}</div>${inp(x,s,'Votre phrase en anglais')}`,
 say:(x,s)=>`<p class="soft">Dites cette phrase à voix haute</p><p class="word" lang="en">${esc(x.en)}</p><p>${esc(x.fr)}</p><div class="r">${au(x.en)}${au(x.en,1)}</div>${mic?`<button class="b g" data-a="mic" ${s.on?'disabled':''}>${s.on?'Je vous écoute…':s.h?'Réessayer':'Parler'}</button>`:'<p class="soft">La reconnaissance vocale n\'est pas disponible ici. Écoutez le modèle, répétez trois fois et comparez à l\'oreille.</p>'}${s.h?`<div class="fb good" role="status"><strong>${s.pc} % des mots reconnus</strong><p class="ws" lang="en">${s.h.map(w=>`<span class="${w[1]?'y':'z'}">${esc(w[0])}</span>`).join('')}</p>${s.pc<100?'<span>Les mots soulignés n\'ont pas été reconnus. Réécoutez-les lentement.</span>':''}</div>`:''}${s.e?`<p class="fb bad">${esc(s.e)}</p>`:''}${cont}`,
 dia:(x,s)=>`<p class="soft">Dialogue : écoutez, puis jouez le rôle « Vous »</p><div class="${s.hide?'hf':''}">${s.hide?'<style>.hf .fr{visibility:hidden}</style>':''}${dial(lesson(x.id))}</div><div class="r"><button class="b g" data-a="hide">${s.hide?'Afficher':'Masquer'} le français</button>${cont.replace('Continuer','Terminer la leçon')}</div>`,
-rev:(x,s)=>{const c=S.cards[kk(x.en)]||{e:2.3,i:0};return`<p class="soft">Dites-le en anglais</p><div class="card"><p class="word" style="font-size:28px">${esc(x.fr)}</p>${s.f?`<p class="word" lang="en" style="font-size:28px;color:var(--act)">${esc(x.en)}</p><div class="r">${au(x.en)}${au(x.en,1)}</div>`:''}</div>${s.f?`<p>Vous l'aviez trouvé ?</p><div class="gr">${['Non','Difficile','Bien','Facile'].map((t,g)=>`<button data-a="gr" data-g="${g}">${t}<small>${plan(nxt(c,g))}</small></button>`).join('')}</div>`:'<button class="b" data-a="show" id="nx">Voir la réponse</button>'}`}};
+rev:(x,s)=>{const c=S.cards[kk(x.en)]||{e:2.3,i:0};return`<p class="soft">Dites-le en anglais</p><div class="card"><p class="word" style="font-size:28px">${esc(x.fr)}</p>${s.f?`${im(x.en,96)}<p class="word" lang="en" style="font-size:28px;color:var(--act)">${esc(x.en)}</p><div class="r">${au(x.en)}${au(x.en,1)}</div>`:''}</div>${s.f?`<p>Vous l'aviez trouvé ?</p><div class="gr">${['Non','Difficile','Bien','Facile'].map((t,g)=>`<button data-a="gr" data-g="${g}">${t}<small>${plan(nxt(c,g))}</small></button>`).join('')}</div>`:'<button class="b" data-a="show" id="nx">Voir la réponse</button>'}`}};
 const opts=(x,s)=>`<div class="opt">${x.opts.map((o,i)=>`<button data-a="op" data-i="${i}" ${s.f?'disabled':''} class="${s.f?(o===x.ans?'good':i===s.c?'bad':''):''}">${esc(o)}</button>`).join('')}</div>${s.f?fb(s.ok,x,x.why)+cont:''}`;
 const inp=(x,s,h)=>s.f?`<p>Votre réponse : <b lang="en">${esc(s.val||'(vide)')}</b></p>${fb(s.ok,x,s.near)}${cont}`:`<form id="fm" class="stack"><label>${esc(h)}<input type="text" id="ans" lang="en" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" value="${esc(s.val||'')}"></label><div class="r"><button class="b">Vérifier</button><button type="button" class="b q" data-a="idk">Je ne sais pas</button></div></form>`;
 function drawS(){const n=ses.steps.length,x=ses.steps[ses.i];
  if(!x){const pc=ses.tot?Math.round(ses.good/ses.tot*100):100;return`<div class="w n ex"><h1>${ses.id?'Leçon terminée':'Révision terminée'}</h1><p>${ses.id?`<span class="big">${pc} %</span> de bonnes réponses du premier coup.`:`${ses.tot} carte${ses.tot>1?'s':''} revue${ses.tot>1?'s':''}.`}</p>${ses.miss.length?`<section><h2>À revoir</h2>${rows(ses.miss)}</section>`:''}${ses.id?'<p class="soft">Les mots et phrases de la leçon sont dans vos révisions, dès demain.</p>':''}<button class="b" data-a="quit">Terminer</button></div>`}
  return`<div class="w n"><div class="top"><button class="b q" data-a="quit" style="padding-left:0">Quitter</button><div class="bar" role="progressbar" aria-valuenow="${ses.i}" aria-valuemax="${n}" aria-label="Avancement"><i style="width:${ses.i/n*100}%"></i></div><span class="soft sm">${ses.i+1}/${n}</span></div><div class="ex">${X[x.k](x,ses.st)}</div></div>`}
-function draw(){const d=due().length;$('#nav').hidden=!!ses;$('#nav').innerHTML=[['home','Accueil'],['les','Leçons'],['rev','Révision'],['lex','Lexique'],['pro','Progrès']].map(([k,t])=>`<button data-a="tab" data-t="${k}" ${tab===k||(tab==='open'&&k==='les')?'aria-current="page"':''}>${I[k]}<span>${t}</span>${k==='rev'&&d?`<i>${d}</i>`:''}</button>`).join('');$('#app').innerHTML=ses?drawS():V[tab]()}
+function draw(){if(gate){$('#nav').hidden=true;$('#app').innerHTML=G();return}const d=due().length;$('#nav').hidden=!!ses;$('#nav').innerHTML=[['home','Accueil'],['les','Leçons'],['rev','Révision'],['lex','Lexique'],['pro','Progrès'],...(who?.role==='a'?[['adm','Admin']]:[])].map(([k,t])=>`<button data-a="tab" data-t="${k}" ${tab===k||(tab==='open'&&k==='les')?'aria-current="page"':''}>${I[k]}<span>${t}</span>${k==='rev'&&d?`<i>${d}</i>`:''}</button>`).join('');$('#app').innerHTML=ses?drawS():V[tab]()}
+/* ---------- accès, PIN et verrou ---------- */
+const API=window.TRAVERSEE?.api||'',get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},put=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+const wait=()=>+get('traversee.wait')||5,VAULT='traversee.coffre';
+let gate=null,who=null,sec=null,msg='',wk=0,people=null,newcode=null,last=Date.now(),lt;
+const ERR={code:'Code non reconnu. Vérifiez-le, puis réessayez.',bloque:"Cet accès est bloqué. Contactez l'administrateur.",appareils:"Ce code est déjà utilisé sur le nombre maximal d'appareils. Demandez à l'administrateur de les délier.",attente:'Trop de tentatives ou serveur occupé. Réessayez dans dix minutes.',jeton:"Votre session n'est plus valable. Saisissez votre code d'accès.",net:'Connexion impossible. Vérifiez Internet, puis réessayez.',serveur:'Le serveur a rencontré une erreur. Réessayez dans un instant.',nom:'Écrivez un nom.',absent:"Cette personne n'existe plus. La liste a été actualisée."};
+async function call(action,d={}){try{const r=await fetch(API,{method:'POST',body:JSON.stringify({action,jeton:sec?.jeton,...d})});return await r.json()}catch(e){return{ok:false,err:'net'}}}
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),un64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),te=new TextEncoder,td=new TextDecoder,cs=crypto.subtle,rnd=n=>crypto.getRandomValues(new Uint8Array(n));
+const pinKey=async(pin,salt)=>cs.deriveKey({name:'PBKDF2',salt,iterations:310000,hash:'SHA-256'},await cs.importKey('raw',te.encode(pin),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+async function seal(pin){const salt=rnd(16),iv=rnd(12),ct=await cs.encrypt({name:'AES-GCM',iv},await pinKey(pin,salt),te.encode(JSON.stringify(sec)));put(VAULT,JSON.stringify({s:b64(salt),i:b64(iv),c:b64(ct),n:0,vu:Date.now()}))}
+const vault=()=>{try{return JSON.parse(get(VAULT))}catch(e){return null}};
+async function unseal(pin){const v=vault();v.n++;put(VAULT,JSON.stringify(v));try{const p=await cs.decrypt({name:'AES-GCM',iv:un64(v.i)},await pinKey(pin,un64(v.s)),un64(v.c));v.n=0;put(VAULT,JSON.stringify(v));return JSON.parse(td.decode(p))}catch(e){return null}}
+async function load(){const f=await(await fetch('content.enc')).json();({L,IM}=JSON.parse(td.decode(await cs.decrypt({name:'AES-GCM',iv:un64(f.iv)},await cs.importKey('raw',un64(sec.cle),'AES-GCM',false,['decrypt']),un64(f.ct)))))}
+const device=()=>{let d=get('traversee.appareil');if(!d)put('traversee.appareil',d=b64(rnd(18)));return d};
+function openGate(m=''){msg=m;gate=vault()?'pin':'code';sec=null;who=null;people=newcode=null;L=[];IM={};if(tab==='open'||tab==='adm')tab='home';rec?.abort();syn?.cancel();draw();$('#app input')?.focus()}
+function forget(m){put(VAULT,null);ses=null;openGate(m)}
+async function enter(){try{await load()}catch(e){return forget("Les leçons n'ont pas pu être ouvertes. Vérifiez Internet, puis saisissez votre code.")}who={role:sec.role,nom:sec.nom,id:sec.id};gate=null;msg='';last=Date.now();draw();check()}
+async function check(){const v=vault();if(!sec||!v)return;const s=sec,r=await call('verifier');if(sec!==s)return;if(r.ok){const w=vault();if(w){w.vu=Date.now();put(VAULT,JSON.stringify(w))}sync()}else if(r.err==='jeton'||r.err==='bloque')forget(ERR[r.err])}
+const later=()=>{if(sec){clearTimeout(lt);lt=setTimeout(sync,20000)}};
+async function sync(){if(!sec||sec.role!=='u')return;const s=sec,c=Object.values(S.cards),r=await call('sync',{t:S.t,etat:JSON.stringify(S),resume:{lecons:Object.keys(S.done).length,mots:c.filter(x=>x.i>=21).length,exercices:Object.values(S.days).reduce((a,b)=>a+b,0)}});if(sec!==s)return;if(r.ok&&r.etat)take(r.etat);else if(r.err==='jeton'||r.err==='bloque')forget(ERR[r.err])}
+function take(j){try{const o=JSON.parse(j);if(o.v===1&&o.t>S.t){S=norm0(o);local();if(!ses&&!gate)draw()}}catch(e){}}
+const pinF=(id,t)=>`<label>${t}<input type="password" id="${id}" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" style="width:100%;min-height:54px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-size:24px;letter-spacing:.3em"></label>`;
+const G=()=>`<div class="hero"><div class="w n"><h1>Traversée</h1><p style="padding-bottom:18px">L'anglais à partir du français</p></div></div><div class="w sec n">${{
+code:`<form id="fcode" class="stack"><h2>Entrez votre code d'accès</h2><label>Code reçu de l'administrateur<input type="text" id="code" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="TRV-XXXXX-XXXXX"></label>${m()}<button class="b" ${wk?'disabled':''}>${wk?'Vérification…':'Continuer'}</button><p class="soft sm">L'administrateur voit votre nom, vos leçons terminées, vos totaux d'exercices et de mots, et votre dernière connexion. Votre progression, y compris les mots que vous ajoutez, est sauvegardée dans son Google Sheets.</p>${vault()?'<button type="button" class="b q" data-a="okpin">Revenir au PIN</button>':''}</form>`,
+newpin:`<form id="fnew" class="stack"><h2>Choisissez un PIN à 6 chiffres</h2><p>Il sera demandé à chaque ouverture sur cet appareil.</p>${pinF('p1','PIN')}${pinF('p2','Répétez le PIN')}${m()}<button class="b" ${wk?'disabled':''}>Enregistrer le PIN</button></form>`,
+pin:`<form id="fpin" class="stack"><h2>Entrez votre PIN</h2>${pinF('p1','PIN à 6 chiffres')}${m()}<button class="b" ${wk?'disabled':''}>${wk?'Ouverture…':'Ouvrir'}</button><button type="button" class="b q" data-a="nopin">PIN oublié : utiliser mon code d'accès</button></form>`}[gate]}</div>`;
+const m=()=>msg?`<p class="fb bad" role="alert">${esc(msg)}</p>`:'';
+const work=async f=>{if(wk)return;wk=1;msg='';const b=$('#app form .b');if(b){b.disabled=true;b.textContent='Un instant…'}try{await f()}finally{wk=0;if(gate){draw();$('#app input')?.focus()}}};
+const F={
+fcode:()=>{const code=$('#code').value.trim();if(!code)return $('#code').focus();work(async()=>{const r=await call('entrer',{code,appareil:device()});if(!r.ok){msg=ERR[r.err]||ERR.serveur;return}
+ sec={jeton:r.jeton,cle:r.cle,role:r.role,nom:r.nom,id:r.id};const old=get('traversee.qui');if(old&&old!==r.id){S=fresh();local();ses=null}put('traversee.qui',r.id);if(r.etat)take(r.etat);gate='newpin'})},
+fnew:()=>{const a=$('#p1').value,b=$('#p2').value;work(async()=>{if(!/^\d{6}$/.test(a))msg='Le PIN doit contenir exactement 6 chiffres.';else if(/^(\d)\1+$/.test(a)||'01234567890'.includes(a)||'09876543210'.includes(a))msg='Ce PIN est trop facile à deviner.';else if(a!==b)msg='Les deux PIN sont différents.';else{await seal(a);await enter()}})},
+fpin:()=>{const a=$('#p1').value;work(async()=>{const v=vault();if(!v)return forget();if(v.n>=5)return forget('Cinq PIN incorrects. Saisissez votre code d\'accès.');if(Date.now()-v.vu>30*864e5&&!navigator.onLine){msg="Plus de 30 jours sans connexion : reliez-vous à Internet pour vérifier votre accès.";return}
+ const s=await unseal(a);if(!s){const n=5-(vault()?.n||5);if(n<=0)return forget('Cinq PIN incorrects. Saisissez votre code d\'accès.');msg=`PIN incorrect. Encore ${n} essai${n>1?'s':''}.`;return}sec=s;await enter();auto()})},
+fadd:()=>{const nom=$('#who').value.trim();if(!nom)return $('#who').focus();adm('creer',{nom})}};
+async function adm(a,d){const r=await call(a,d);if(!who)return;if(r.ok){people=r.gens;newcode=r.code?{code:r.code,nom:r.nom}:a==='liste'?newcode:null}else if(r.err==='jeton')return forget(ERR.jeton);else{toast(ERR[r.err]||ERR.serveur);people||=[]}if(tab==='adm'&&!ses&&!gate){draw();if(r.code)scrollTo(0,0)}}
+const ago=t=>{if(!t)return'jamais connecté';const n=Math.floor((Date.now()-t)/864e5);return n<1?"vu aujourd'hui":n===1?'vu hier':`vu il y a ${n} jours`};
+V.adm=()=>{if(!people)adm('liste');return`<div class="w sec n stack"><h1>Administration</h1>${newcode?`<div class="card"><p>Code de <b>${esc(newcode.nom)}</b></p><p class="word" style="font-size:26px">${esc(newcode.code)}</p><p class="soft">Il ne sera plus affiché. Transmettez-le uniquement à cette personne.</p><button class="b" data-a="cpc">Copier le message</button></div>`:''}
+<form id="fadd" class="stack"><h2>Ajouter une personne</h2><label>Nom<input type="text" id="who" maxlength="60" autocomplete="off"></label><button class="b">Créer son code</button></form>
+<section><div class="r" style="justify-content:space-between"><h2>${people?people.length+' personne'+(people.length>1?'s':''):'Chargement…'}</h2><button class="b q" data-a="relist">Actualiser</button></div>${(people||[]).map(p=>`<details style="border-bottom:1px solid var(--line);padding:12px 0"><summary style="cursor:pointer;min-height:44px"><b>${esc(p.nom)}</b>${p.actif?'':' <b style="color:var(--red)">bloqué</b>'}<br><span class="soft sm">${esc(p.lecons)}/${L.length} leçons · ${esc(p.exercices)} exercices · ${esc(p.mots)} mots ancrés · ${ago(p.vu)}</span></summary><div class="r" style="padding-top:10px"><button class="b g" data-a="ad" data-x="${p.actif?'bloquer':'activer'}" data-id="${esc(p.id)}">${p.actif?'Bloquer':'Réactiver'}</button><button class="b g" data-a="ad" data-x="recoder" data-id="${esc(p.id)}">Nouveau code</button><button class="b g" data-a="ad" data-x="delier" data-id="${esc(p.id)}">Délier ${esc(p.appareils)} appareil${p.appareils>1?'s':''}</button><span><button class="b q" data-a="sup" data-id="${esc(p.id)}">Supprimer</button></span></div></details>`).join('')}</section></div>`};
+for(const e of['pointerdown','keydown','input'])addEventListener(e,()=>last=Date.now(),true);
+const idle=()=>{if(API&&!gate&&Date.now()-last>wait()*6e4)openGate('Verrouillé après inactivité.')};setInterval(idle,5000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)idle();else if(sec&&dirty)sync()});
 /* ---------- déroulement ---------- */
-function auto(){const x=ses?.steps[ses.i];if(!x)return;if(S.listen&&(x.k==='card'||x.k==='dict'||x.dir==='au'))speak(x.en);if(x.k==='type'||x.k==='dict')$('#ans')?.focus({preventScroll:true})}
+function auto(){if(gate)return;const x=ses?.steps[ses.i];if(!x)return;if(S.listen&&(x.k==='card'||x.k==='dict'||x.dir==='au'))speak(x.en);if(x.k==='type'||x.k==='dict')$('#ans')?.focus({preventScroll:true})}
 function judge(ok){const x=ses.steps[ses.i],s=ses.st;s.f=1;s.ok=ok;if(!x.again){ses.tot++;if(ok)ses.good++;else if(x.k!=='gram'&&!ses.miss.some(m=>m[0]===x.en))ses.miss.push([x.en,x.fr])}
  if(!ok){const r={...x,again:1};const last=ses.steps.at(-1).k==='dia';ses.steps.splice(last?-1:ses.steps.length,0,r)}tick();draw();if(S.listen&&x.en)speak(x.en);$('#nx')?.focus({preventScroll:true});$('#nx')?.scrollIntoView({block:'nearest'})}
 function adv(){const x=ses.steps[ses.i];if(['card','tip','list','say','dia'].includes(x.k))tick();rec?.abort();ses.i++;ses.st={};
@@ -177,7 +227,10 @@ function listen(){const x=ses.steps[ses.i],s=ses.st,here=()=>ses&&ses.st===s;syn
  rec.onerror=e=>{if(/not-allowed|service|audio-capture/.test(e.error)){mic=false}else if(e.error!=='aborted')s.e=e.error==='network'?'La reconnaissance vocale demande une connexion Internet.':"Je n'ai rien entendu. Rapprochez-vous du micro et réessayez.";got=true};
  rec.onend=()=>{s.on=0;if(!got)s.e="Je n'ai rien entendu. Réessayez.";if(here())draw()};try{rec.start()}catch(e){s.on=0;mic=false;draw()}}
 const A={
- tab:d=>{tab=d.t;draw();scrollTo(0,0)},open:d=>{modal=d.id;tab='open';draw();scrollTo(0,0)},go:d=>start({id:d.id,steps:build(lesson(d.id))}),
+ lock:()=>openGate(),nopin:()=>{gate='code';msg='';draw()},okpin:()=>openGate(),repin:()=>{gate='newpin';msg='';draw()},relist:()=>{people=null;draw()},ad:d=>adm(d.x,{id:d.id}),sup:(d,b)=>{b.parentNode.innerHTML=`<button class="b g" data-a="ad" data-x="supprimer" data-id="${esc(d.id)}">Oui, supprimer avec sa progression</button>`},
+ out:(d,b)=>{$('#out').innerHTML='<button class="b g" data-a="outy">Oui, déconnecter</button>'},outy:async()=>{await sync();if(sec)await call('sortir');forget('Appareil déconnecté.')},
+ cpc:async()=>{const t=`Bonjour ${newcode.nom}, voici votre accès personnel à Traversée (anglais) :\n${location.origin+location.pathname}\nCode : ${newcode.code}\nCe code est personnel, merci de ne pas le partager.`;try{await navigator.clipboard.writeText(t);toast('Message copié.')}catch(e){toast('Copie refusée : notez le code à la main.')}},
+ tab:d=>{if(tab==='adm'&&d.t!=='adm')newcode=null;if(d.t==='adm')people=null;tab=d.t;draw();scrollTo(0,0)},open:d=>{modal=d.id;tab='open';draw();scrollTo(0,0)},go:d=>start({id:d.id,steps:build(lesson(d.id))}),
  rev:()=>revise(due().slice(0,40)),extra:()=>revise(all().filter(x=>S.cards[kk(x.en)]).sort((a,b)=>{const p=S.cards[kk(a.en)],r=S.cards[kk(b.en)];return r.l-p.l||p.i-r.i}).slice(0,15)),
  au:d=>speak(d.t,d.s),nx:adv,quit:()=>{rec?.abort();syn?.cancel();ses=null;if(tab==='open')tab='les';draw();scrollTo(0,0)},
  op:d=>{const x=ses.steps[ses.i];ses.st.c=+d.i;judge(x.opts[d.i]===x.ans)},
@@ -190,11 +243,11 @@ const A={
  copy:async()=>{const t=JSON.stringify(S);$('#bak').value=t;try{await navigator.clipboard.writeText(t)}catch(e){$('#bak').select();toast('Copie automatique refusée : le code est sélectionné, copiez-le à la main.')}},
  rest:()=>{try{const o=JSON.parse($('#bak').value);if(o.v!==1||typeof o.cards!=='object'||typeof o.done!=='object')throw 0;S=norm0(o);save();draw()}catch(e){toast("Ce code n'est pas une sauvegarde valide. Collez-le en entier.")}},
  rz:()=>{$('#rz').innerHTML='<span>Effacer toute la progression ?</span><button class="b g" data-a="rzy">Oui, effacer</button><button class="b q" data-a="tab" data-t="pro">Annuler</button>'},rzy:()=>{S=fresh();save();draw()}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b.dataset)});
-document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id!=='fm')return;const x=ses.steps[ses.i],v=$('#ans').value.trim();if(!v)return $('#ans').focus();ses.st.val=v;const a=norm(v),b=norm(x.en);let ok=a===b;if(!ok&&'to '+a===b){ok=true;ses.st.near='Le verbe à l\'infinitif s\'écrit avec « to ».'}judge(ok)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b.dataset,b)});
+document.addEventListener('submit',e=>{e.preventDefault();if(F[e.target.id])return F[e.target.id](e.target);if(e.target.id!=='fm')return;const x=ses.steps[ses.i],v=$('#ans').value.trim();if(!v)return $('#ans').focus();ses.st.val=v;const a=norm(v),b=norm(x.en);let ok=a===b;if(!ok&&'to '+a===b){ok=true;ses.st.near='Le verbe à l\'infinitif s\'écrit avec « to ».'}judge(ok)});
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){q=t.value;$('#res').innerHTML=res()}if(t.id==='ans')ses.st.val=t.value});
-document.addEventListener('change',e=>{const t=e.target;if(t.id==='goal')S.goal=+t.value;else if(t.id==='accent')S.accent=t.value;else if(t.id==='listen')S.listen=t.value==='1';else return;save()});
-const boot=d=>{if(d?.tab){tab=d.tab;modal=d.modal;ses=d.ses;q=d.q||''}draw();cloud();window.claude?.use?.('tts').then(t=>tts=t).catch(()=>{})};
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='goal')S.goal=+t.value;else if(t.id==='accent')S.accent=t.value;else if(t.id==='listen')S.listen=t.value==='1';else if(t.id==='wait')return put('traversee.wait',t.value);else return;save()});
+const boot=d=>{if(API)return openGate();if(!L.length&&!window.LESSONS)return void($('#app').innerHTML='<div class="w sec"><h1>Traversée</h1><p>Le serveur des accès n\'est pas encore configuré (fichier config.js).</p></div>');if(d?.tab){tab=d.tab;modal=d.modal;ses=d.ses;q=d.q||''}draw();cloud();window.claude?.use?.('tts').then(t=>tts=t).catch(()=>{})};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({tab,modal,ses,q}));hot?.ready?hot.ready(boot):boot(hot?.data);
 /* ---------- installation (hors de Claude) ---------- */
 if(self===top&&/^https?:$/.test(location.protocol)&&'serviceWorker'in navigator){const m=document.createElement('link');m.rel='manifest';m.href='manifest.webmanifest';document.head.append(m);const a=document.createElement('link');a.rel='apple-touch-icon';a.href='icon-192.png';document.head.append(a);navigator.serviceWorker.register('sw.js').catch(()=>{})}

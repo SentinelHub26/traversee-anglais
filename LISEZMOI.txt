@@ -1,11 +1,8 @@
-TRAVERSÉE - installer l'application sur téléphone avec GitHub Pages
+TRAVERSÉE - version sécurisée
 
-1. Créez un dépôt public, par exemple « traversee-anglais ».
-2. Déposez à la racine tous les fichiers de ce dossier (Add file > Upload files > Commit).
-3. Settings > Pages > Source : Deploy from a branch > main, / (root) > Save.
-4. Après une à deux minutes, ouvrez l'adresse affichée dans Chrome (Android) ou Safari (iPhone).
-5. Android : menu ⋮ > Installer l'application. iPhone : Partager > Sur l'écran d'accueil.
+Fichiers à garder ensemble à la racine du dépôt GitHub Pages.
+- config.js : adresse du serveur des accès (application Web Apps Script). Sans elle, l'application ne s'ouvre pas.
+- content.enc : leçons chiffrées. La clé se trouve uniquement dans le script Code.gs : ne le déposez JAMAIS sur GitHub.
+- sw.js : changez le numéro de version à chaque mise à jour, sinon les téléphones gardent l'ancienne version.
 
-Modifier les leçons : fichier content.js. À chaque mise à jour, changez le numéro de version au début de sw.js,
-sinon les téléphones gardent l'ancienne version.
-La progression reste sur chaque téléphone (Progrès > Sauvegarde pour la transférer).
+Installer : Android, Chrome > menu > Installer l'application. iPhone, Safari > Partager > Sur l'écran d'accueil.
