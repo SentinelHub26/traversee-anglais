@@ -1,4 +1,4 @@
-TRAVERSÉE - version sécurisée
+LANGAGES CROSSOVER - version sécurisée
 
 Fichiers à garder ensemble à la racine du dépôt GitHub Pages.
 - config.js : adresse du serveur des accès (application Web Apps Script). Sans elle, l'application ne s'ouvre pas.
